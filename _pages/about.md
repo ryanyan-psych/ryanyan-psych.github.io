@@ -11,7 +11,7 @@ redirect_from:
 
 <img class="headshot" src="{{ base_path }}/images/profile.png" alt="Ryan Yan" />
 
-Hi! I am glad you are here. I am Ryan Yan (Chinese name: 严严/嚴嚴), and I use she/her pronouns. I am interested in how decision-making and incentive processing interact with people's subjective experience, both within-person over time, and as personality traits. To investigate these processes, I integrate fMRI, pupillometry, behavioral experiments, time-intensive self-reports, and computational modeling.
+Hi! I am glad you are here. I am Ryan Yan (Chinese name: 严严/嚴嚴), and I use she/her pronouns. I study how reward processing and decision-making interact with the subjective experience of affect, both as they fluctuate within individuals over time and in the context of affective psychopathology (e.g., anhedonia or mood instability). To investigate these processes, I integrate fMRI, pupillometry, behavioral experiments, time-intensive self-reports, and computational modeling.
 
 Currently, I am a [fifth-year PhD student in Psychology at Stanford University](https://psychology.stanford.edu/people/ryan-yan-yan) (affective area) supervised by Brian Knutson. Before moving to California, I completed two Master's degrees in psychiatry and clinical neuroscience at the University of Oxford funded by the Rhodes Scholarship, working with Michael Browning and Laurence Hunt. I completed my BSc in psychology at Nanjing University in China.
 
